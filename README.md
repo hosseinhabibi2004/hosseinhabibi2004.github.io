@@ -1,26 +1,28 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Hossein Habibi — Software Engineer · AI, Data & Agentic Systems" width="100%" />
+  <img src="assets/banner.png" alt="Hossein Habibi, Software Engineer, AI, Data and Agentic Systems" width="100%" />
 </div>
 
 <p align="center">
   <a href="https://hosseinhabibi2004.github.io/"><img src="https://img.shields.io/badge/Live_R%C3%A9sum%C3%A9-hosseinhabibi2004.github.io-294FD5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live résumé"></a>
-  <a href="https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest/download/hossein-habibi-resume.pdf"><img src="https://img.shields.io/badge/Download_PDF-Latest-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download PDF"></a>
+  <a href="https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest/download/hossein-habibi-resume.pdf"><img src="https://img.shields.io/badge/Download_PDF-Latest-111827?style=for-the-badge" alt="Download PDF"></a>
   <a href="https://www.linkedin.com/in/hossein-habibi-924419354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hosseinhabibi2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## Hi, I'm Hossein
+## About
 
-I'm a software engineer with six years of development experience (self-taught since 2020) and co-founder & CTO of **WeNova Studio**, where we've delivered 10+ products on **Django** and **PostgreSQL**. My work sits around production **LLM agents**, **RAG**, **fine-tuning** and **data & ML** — from tool-calling chatbots and model evaluations to a real-estate data platform and price-prediction models.
+I'm a software engineer with six years of development experience, self-taught since 2020, and co-founder & CTO of **WeNova Studio**. We've delivered more than 10 products on **Django** and **PostgreSQL**, with Next.js and React Native frontends built with AI-assisted workflows.
 
-Away from product code, I like making AI practical for a team: introducing **AI coding harnesses** (Claude Code, Cursor, Codex, OpenCode) and automating internal workflows with **skills**, **MCP servers** and **n8n**.
+Most of my work is on production **LLM agents**: tool calling with LangChain and LangGraph, MCP servers and RAG systems. I also fine-tune models with PyTorch and Hugging Face (LoRA, GRPO), run open models on Ollama and vLLM, and occasionally build price-prediction models (CatBoost, LightGBM) or real-estate data platforms with Metabase dashboards.
+
+Outside product work, I set up AI coding workflows for the studio (Claude Code, Cursor, Codex, OpenCode) and automate internal tasks with skills, MCP and n8n.
 
 ## Current focus
 
-- **AI agents & RAG** — LangGraph agents with tool calling, MCP servers, hybrid search and vector databases (Qdrant, ChromaDB, pgvector).
-- **Fine-tuning & serving** — PyTorch and Hugging Face (Transformers, PEFT, TRL), LoRA SFT and GRPO; self-hosted inference with vLLM and Ollama.
-- **Data & ML** — price-prediction models (CatBoost, LightGBM, PyTorch), a real-estate data platform with 500K+ Tabriz listings, and Metabase dashboards with advanced SQL.
-- **Automation** — n8n, Make, Zapier, Claude Code skills and plugins, and internal agents connected to logs and DevOps.
+- **Agents & RAG**: LangGraph agents with tool calling, MCP servers, hybrid search and vector stores (Qdrant, ChromaDB, pgvector).
+- **Fine-tuning & inference**: PyTorch and Hugging Face (Transformers, PEFT, TRL), LoRA SFT and GRPO; serving open models with vLLM and Ollama.
+- **Data & ML**: price-prediction models with CatBoost and LightGBM, a real-estate data platform covering 500K+ Tabriz listings, and advanced SQL dashboards in Metabase.
+- **Automation**: n8n, Make and Zapier workflows, Claude Code skills and plugins, and internal agents connected to logs and DevOps.
 
 ## Featured work
 
@@ -33,14 +35,14 @@ Away from product code, I like making AI practical for a team: introducing **AI 
 
 ## Toolbox
 
-**AI & LLM** — Python · PyTorch · Hugging Face · LangChain / LangGraph · MCP · RAG · vLLM · Ollama  
-**Backend** — Django / DRF · FastAPI · PostgreSQL · Redis · Celery · Elasticsearch · Docker · Kubernetes  
-**Data & automation** — pandas · scikit-learn · CatBoost / LightGBM · Metabase · n8n · Claude Code
+**AI & LLM**: Python · PyTorch · Hugging Face · LangChain / LangGraph · MCP · RAG · vLLM · Ollama  
+**Backend**: Django / DRF · FastAPI · PostgreSQL · Redis · Celery · Elasticsearch · Docker · Kubernetes  
+**Data & automation**: pandas · scikit-learn · CatBoost / LightGBM · Metabase · n8n · Claude Code
 
 ## This repo
 
-- [`index.html`](index.html) — single-file résumé served at **https://hosseinhabibi2004.github.io/**
-- [`.github/workflows/publish.yml`](.github/workflows/publish.yml) — builds the one-page A4 PDF with headless Chrome on every change to `index.html` and updates the [`latest` release](https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest).
+- [`index.html`](index.html): single-file résumé served at **https://hosseinhabibi2004.github.io/**
+- [`.github/workflows/publish.yml`](.github/workflows/publish.yml): builds the one-page A4 PDF with headless Chrome on every change to `index.html` and updates the [`latest` release](https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest).
 
 <p align="center">
   <a href="https://hosseinhabibi2004.github.io/">Live résumé</a> ·
