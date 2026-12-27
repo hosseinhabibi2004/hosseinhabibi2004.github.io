@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hossein-habibi-924419354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/hosseinhabibi2004"><img src="https://img.shields.io/badge/Hugging_Face-1F2937?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>
   <a href="https://t.me/hosseinhabibi2004"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://t.me/technicality_nothing"><img src="https://img.shields.io/badge/Tech_Channel-294FD5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram channel"></a>
   <a href="mailto:hosseinhabibi2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -49,6 +50,7 @@ Outside product work, I set up AI coding workflows for the studio (Claude Code, 
 <p align="center">
   <a href="https://hosseinhabibi2004.github.io/">Live résumé</a> ·
   <a href="https://www.linkedin.com/in/hossein-habibi-924419354">LinkedIn</a> ·
+  <a href="https://huggingface.co/hosseinhabibi2004">Hugging Face</a> ·
   <a href="https://t.me/hosseinhabibi2004">Telegram</a> ·
   <a href="https://t.me/technicality_nothing">Tech Channel</a> ·
   <a href="mailto:hosseinhabibi2004@gmail.com">hosseinhabibi2004@gmail.com</a>
