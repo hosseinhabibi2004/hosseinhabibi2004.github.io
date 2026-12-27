@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Hossein Habibi, Software Engineer, AI, Data and Agentic Systems" width="100%" />
+  <img src="assets/header.png" alt="Hossein Habibi, Software Engineer, AI, Data and Agentic Systems" width="100%" />
 </div>
 
 <p align="center">
@@ -9,15 +9,19 @@
   <a href="mailto:hosseinhabibi2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## About
+## Hi, I'm Hossein 👋
 
-I'm a software engineer with six years of development experience, self-taught since 2020, and co-founder & CTO of **WeNova Studio**. We've delivered more than 10 products on **Django** and **PostgreSQL**, with Next.js and React Native frontends built with AI-assisted workflows.
+I'm a software engineer with six years of development experience, self-taught since 2020, and co-founder & CTO of **WeNova Studio**. We've delivered 10+ products on **Django** and **PostgreSQL**, with Next.js and React Native frontends built with AI-assisted development.
 
 Most of my work is on production **LLM agents**: tool calling with LangChain and LangGraph, MCP servers and RAG systems. I also fine-tune models with PyTorch and Hugging Face (LoRA, GRPO), run open models on Ollama and vLLM, and occasionally build price-prediction models (CatBoost, LightGBM) or real-estate data platforms with Metabase dashboards.
 
 Outside product work, I set up AI coding workflows for the studio (Claude Code, Cursor, Codex, OpenCode) and automate internal tasks with skills, MCP and n8n.
 
-## Current focus
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,kubernetes,pytorch,ts,js,nextjs,react,fastapi,git,github,gitlab,linux&perline=8" alt="Tech stack" />
+</div>
+
+## What I'm working on
 
 - **Agents & RAG**: LangGraph agents with tool calling, MCP servers, hybrid search and vector stores (Qdrant, ChromaDB, pgvector).
 - **Fine-tuning & inference**: PyTorch and Hugging Face (Transformers, PEFT, TRL), LoRA SFT and GRPO; serving open models with vLLM and Ollama.
@@ -33,16 +37,14 @@ Outside product work, I set up AI coding workflows for the studio (Claude Code, 
 | **[Iran GeoJSON](https://github.com/hosseinhabibi2004/iran-geojson)** | Clean OpenStreetMap GeoJSON for Iran's provinces and counties, with Persian and English names, ready for maps and dashboards. | Python · GIS |
 | **[Housing Price in Beijing](https://github.com/hosseinhabibi2004/housing-price-in-beijing)** | Exploratory data analysis of 318,851 housing listings: cleaning, outlier removal, feature engineering and geo/time-series visuals. | pandas · NumPy · Seaborn |
 
-## Toolbox
-
-**AI & LLM**: Python · PyTorch · Hugging Face · LangChain / LangGraph · MCP · RAG · vLLM · Ollama  
-**Backend**: Django / DRF · FastAPI · PostgreSQL · Redis · Celery · Elasticsearch · Docker · Kubernetes  
-**Data & automation**: pandas · scikit-learn · CatBoost / LightGBM · Metabase · n8n · Claude Code
-
 ## This repo
 
 - [`index.html`](index.html): single-file résumé served at **https://hosseinhabibi2004.github.io/**
 - [`.github/workflows/publish.yml`](.github/workflows/publish.yml): builds the one-page A4 PDF with headless Chrome on every change to `index.html` and updates the [`latest` release](https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest).
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=hosseinhabibi2004&hide_border=false&border=e2e8f4&background=ffffff&ring=294fd5&fire=294fd5&currStreakLabel=294fd5&sideLabels=374151&dates=7b8496" alt="GitHub streak" />
+</div>
 
 <p align="center">
   <a href="https://hosseinhabibi2004.github.io/">Live résumé</a> ·
