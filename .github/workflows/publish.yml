@@ -1,0 +1,43 @@
+name: Publish resume
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - ".github/workflows/publish.yml"
+  workflow_dispatch:
+
+jobs:
+  pdf-release:
+    name: Build PDF and update release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Chrome
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+      - name: Build PDF
+        run: |
+          set -euo pipefail
+          "${{ steps.chrome.outputs.chrome-path }}" \
+            --headless=new \
+            --no-sandbox \
+            --disable-gpu \
+            --no-pdf-header-footer \
+            --print-to-pdf="$PWD/hossein-habibi-resume.pdf" \
+            "file://$PWD/index.html"
+          test -s hossein-habibi-resume.pdf
+          ls -lh hossein-habibi-resume.pdf
+      - name: Update latest release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest résumé
+          body: |
+            Résumé PDF built automatically from `index.html` at commit `${{ github.sha }}`.
+          files: hossein-habibi-resume.pdf
+          overwrite_files: true
+          make_latest: true
