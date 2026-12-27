@@ -5,6 +5,9 @@
 <p align="center">
   <a href="https://hosseinhabibi2004.github.io/"><img src="https://img.shields.io/badge/Live_R%C3%A9sum%C3%A9-hosseinhabibi2004.github.io-294FD5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live résumé"></a>
   <a href="https://github.com/hosseinhabibi2004/hosseinhabibi2004.github.io/releases/latest/download/hossein-habibi-resume.pdf"><img src="https://img.shields.io/badge/Download_PDF-Latest-111827?style=for-the-badge" alt="Download PDF"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/hossein-habibi-924419354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://t.me/hosseinhabibi2004"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://t.me/technicality_nothing"><img src="https://img.shields.io/badge/Tech_Channel-294FD5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram channel"></a>
